@@ -416,6 +416,7 @@ A full 30-day content calendar exists at:
 
 After Day 30, rotate back to Day 1 — posts are evergreen.
 Update stats and community sentiment pulls using the Sunday research brief.
+> ⏸️ **Weekly research agent ON HOLD as of Dec 13, 2026**: no Sunday briefs until it is re-enabled. Re-enable steps are in `~/Desktop/ClaudeWork/aitoolgrade_research/CLAUDE.md`.
 
 ### Generating New Posts
 When new content is published, generate posts for the @AIToolGrade brand account:
